@@ -15,7 +15,7 @@ on:
 
 env:
   IMAGE_NAME: "muen/salt"
-  SALT_VERSION: "3007.6"
+  SALT_VERSION: "3007.14"
 
 jobs:
   docker:
